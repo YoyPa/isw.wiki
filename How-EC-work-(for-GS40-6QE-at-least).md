@@ -1,6 +1,8 @@
-To illustrate:
+<a href="https://github.com/YoyPa/isw/blob/master/wiki/ec.png">
+	<img src="https://github.com/YoyPa/isw/blob/master/wiki/ec.png" width="427" height="480" border="10" />
+</a>
 
-![ec](https://github.com/YoyPa/isw/blob/master/wiki/ec.png)
+In PDF -> https://github.com/YoyPa/isw/raw/master/wiki/ec.pdf
 
 Description:
 - TOP/LEFT, an entire EC dump:
@@ -15,3 +17,5 @@ Description:
   - The left part of values are in hexadecimal while the right one is in decimal.
 - MIDDLE/RIGHT, correspond to F1 and F2 in hexadecimal/decimal/RevolutionsPerMinute, used by BOTTOM graphs.
 - BOTTOM, used to highlight a mismatch (bug ?) between config LEFT and reality RIGHT.
+
+If ADDRESS used differ on your laptop use option -a to change it (default 0x6a).
