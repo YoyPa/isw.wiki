@@ -17,5 +17,3 @@ Description:
   - The left part of values are in hexadecimal while the right one is in decimal.
 - MIDDLE/RIGHT, correspond to F1 and F2 in hexadecimal/decimal/RevolutionsPerMinute, used by BOTTOM graphs.
 - BOTTOM, used to highlight a mismatch (bug ?) between config LEFT and reality RIGHT.
-
-If ADDRESS used differ on your laptop use option -a to change it (default 0x6a).
