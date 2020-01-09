@@ -7,7 +7,7 @@ If it show ```kernel/drivers/acpi/ec_sys.ko``` the module is builtin.
 Once you have the info, two scenarios:
 * ec_sys **IS** a builtin kernel module:
   * Add ```ec_sys.write_support=1``` in ```/etc/default/grub```.
-  * Update grub: ```update-grub``` (Manjaro) or ```grub-mkconfig -o /boot/grub/grub.cfg``` (Arch)
+  * Update grub: ```update-grub```(Manjaro) or ```grub-mkconfig -o /boot/grub/grub.cfg```(Arch)
   * Reboot.
 * ec_sys **IS NOT** a builtin kernel module:
   * Copy both ```isw-ec_sys.conf``` files provided with same path (Arch AUR package will do it for you):
