@@ -10,7 +10,7 @@ Once you have the info, two scenarios:
   * Update grub: ```update-grub```(Manjaro) or ```grub-mkconfig -o /boot/grub/grub.cfg```(Arch)
   * Reboot.
 * ec_sys **IS NOT** a builtin kernel module:
-  * Copy both ```isw-ec_sys.conf``` files provided with same path (Arch AUR package will do it for you):
+  * Copy both ```isw-ec_sys.conf``` files provided with same path (AUR package will do it for you):
     * ```etc/modprobe.d/isw-ec_sys.conf```
     * ```etc/modules-load.d/isw-ec_sys.conf```
   * Reboot **OR** modprobe ec_sys write_support=1.
