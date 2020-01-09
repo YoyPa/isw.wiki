@@ -14,3 +14,9 @@ Once you have the info, two scenarios:
     * ```etc/modprobe.d/isw-ec_sys.conf```
     * ```etc/modules-load.d/isw-ec_sys.conf```
   * Reboot **OR** modprobe ec_sys write_support=1.
+
+You can check if it's correctly configured with:
+```
+< /sys/module/ec_sys/parameters/write_support
+Y
+```
