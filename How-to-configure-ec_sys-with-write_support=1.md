@@ -20,3 +20,7 @@ You can check if it's correctly configured with:
 < /sys/module/ec_sys/parameters/write_support
 Y
 ```
+```
+ls -l /sys/kernel/debug/ec/ec0/io
+-rw------- 1 root root 0  9 janv. 14:36 /sys/kernel/debug/ec/ec0/io
+```
